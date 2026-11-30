@@ -1,0 +1,6 @@
+{
+  "name": "Spotify Korea Renewal",
+  "description": "비공식 스포티파이 코리아 UI 리뉴얼 데모(Spotify 공식 아님): 3D 오디오 웨이브폼, Web Audio 사운드 데모, 참고 차트 및 요금제 비교 체험",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
